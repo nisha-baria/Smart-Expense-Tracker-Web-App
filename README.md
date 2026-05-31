@@ -1,16 +1,27 @@
-# React + Vite
+Smart Expense Tracker
+A full-stack MERN application designed to efficiently track and visualize personal daily expenses. This project helps users manage their finances by providing categorized insights and date-based filtering.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+Real-time Logging: Add, view, and delete daily expenses effortlessly.
+Smart Filtering: Filter expenses by specific categories or by a selected date using an integrated calendar.
+Data Visualization: Visualize spending patterns with dynamic Pie Charts powered by Recharts.
+Responsive UI: Clean and user-friendly interface built with Tailwind CSS.
 
-Currently, two official plugins are available:
+🛠️ Tech Stack
+Frontend: React.js, Tailwind CSS, Recharts
+Backend: Node.js, Express.js
+Database: MongoDB
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+📂 Project Structure
+client/: Contains the React frontend application.
+server/: Contains the Node.js/Express backend API.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚙️ How to Run
+Clone the repository:
+Bash
+git clone <your-repository-url>
+2. **Install dependencies**:
+   ```bash
+npm install
+Start the server:
+npm start
